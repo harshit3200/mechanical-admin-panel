@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+*{
+    font-family: Poppins;
+}
+
+
+@layer utilities{
+/* Hide scrollbar but still allow scrolling */
+.hide-scrollbar {
+    overflow: scroll; /* Allow scrolling */
+  }
+  
+  /* Hide the scrollbar in webkit browsers (Chrome, Safari, Edge) */
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none; /* Hide the scrollbar */
+  }
+  
+  
+}
